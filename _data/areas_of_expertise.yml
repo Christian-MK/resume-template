@@ -1,23 +1,27 @@
 # Areas of Expertise
-# Strategic Communication & Stakeholder Alignment
-- skill: Strategic Communication & Stakeholder Alignment
-  description: I build alignment across technical teams, executives, clients, researchers, and community stakeholders by adapting complex information to the needs of different audiences. I am particularly effective at facilitating conversations where priorities, terminology, or perspectives initially differ.
-
-# Product & Project Leadership
-- skill: Product & Project Leadership
-  description: I lead complex technical work from ambiguous requirements through delivery, translating strategic goals into development priorities, plans, and actionable work. My experience includes coordinating distributed development teams while balancing product, operational, and stakeholder needs.
+# Technical Project & Product Leadership
+- skill: Technical Project & Product Leadership
+  description: I lead complex technical initiatives from problem definition through delivery, translating strategic objectives into development priorities, roadmaps, and actionable plans. My experience includes coordinating distributed engineering teams, managing resources across concurrent projects, navigating dependencies, and balancing stakeholder needs.
 
 # Systems Analysis & Requirements Translation
 - skill: Systems Analysis & Requirements Translation
   description: I excel at understanding complex systems and turning evolving or incomplete needs into clear requirements. My work has included requirements elicitation, process analysis, use cases, user stories, technical architecture, documentation, and translating between technical and non-technical stakeholders.
 
-# Research & Applied Analysis
-- skill: Research & Applied Analysis
-  description: My research background allows me to enter unfamiliar domains quickly, evaluate complex information, identify meaningful patterns, and translate findings into practical decisions. My work has spanned AI governance, data provenance, decentralized systems, records management, and regulatory requirements.
+# Applied AI & AI-Assisted Development
+- skill: Applied AI & AI-Assisted Development
+  description: I develop practical applications leveraging large language models to explore how generative AI can improve software development and project delivery while preserving human oversight. My approach emphasizes structured context management, specification-driven development, agent orchestration, and human auditability, with particular attention to the reliability and quality of AI-generated deliverables.
+
+# Strategic Communication & Stakeholder Alignment
+- skill: Strategic Communication & Stakeholder Alignment
+  description: I build alignment across technical teams, executives, clients, researchers, and community stakeholders by adapting complex information to the needs of different audiences. I am particularly effective at facilitating conversations where priorities, terminology, or perspectives initially differ.
 
 # Governance, Risk & Operational Management
 - skill: Governance, Risk & Operational Management
   description: I develop the policies, processes, and documentation that help organizations operate consistently and manage risk. My experience includes risk assessment, SOP development, compliance initiatives, audit coordination, information governance, and grant oversight.
+
+# Research & Applied Analysis
+- skill: Research & Applied Analysis
+  description: My research background allows me to enter unfamiliar domains quickly, evaluate complex information, identify meaningful patterns, and translate findings into practical decisions. My work has spanned AI governance, data provenance, decentralized systems, records management, and regulatory requirements.
 
 # Ambiguity Management
 - skill: Ambiguity Management
